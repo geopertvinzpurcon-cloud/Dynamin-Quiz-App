@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Quiz Application</h1>
+            <p class="subtitle">JavaScript & jQuery Quiz - 20 Questions</p>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Questions Container (Scrollable) -->
+            <div id="questions-container" class="questions-container">
+                <!-- Questions will be dynamically inserted here -->
+            </div>
+
+            <!-- Score Tally Section -->
+            <div id="score-section" class="score-section" style="display: none;">
+                <div class="score-box">
+                    <h2>Quiz Complete!</h2>
+                    <div class="score-display">
+                        <p class="score-label">Your Final Score:</p>
+                        <h1 id="final-score">0 / 20</h1>
+                        <p id="score-percentage">0%</p>
+                    </div>
+                    <div id="score-feedback" class="score-feedback"></div>
+                    <button id="restart-btn" class="btn-restart">Restart Quiz</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-section">
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <p id="progress-text" class="progress-text">0 / 20 Answered</p>
+
+                <center><p>© 2025 Dynamic Quiz App</p></center>
+                <center><p>© Created by Purcon/Fulgencio</p></center>
+        </div>
+    </div>
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Quiz Script -->
+    <script src="script.js"></script>
+</body>
+</html>
